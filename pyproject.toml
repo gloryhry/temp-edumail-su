@@ -1,0 +1,10 @@
+[project]
+name = "edumail-api"
+version = "0.1.0"
+description = "edumail.su 临时邮箱 Python API 调用库"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.uv]
+package = false
